@@ -249,4 +249,31 @@ ex:
 
 ## GET /chatqueue/:userId
 
-TODO 
+TODO
+
+### Request
+#### Header
+Content-Type: application/json
+
+#### Path Parameter
+| key | type | required |
+| :--- | :--- | :--- |
+| userId | String | true |
+
+### Response
+#### Status
+| status | type | 
+| :--- | :--- | 
+| 200 | OK |
+| 404 | NOT FOUND |
+
+#### body(json)
+| key | type | required | description |
+| :--- | :--- | :--- |:--- |
+| TBD | String | true | |
+
+ex:
+```
+{
+}
+```
