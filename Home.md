@@ -1,5 +1,11 @@
 Welcome to the Kodokura wiki!
 
+# Tools
+
+Miro: https://miro.com/app/board/o9J_km80UbY=/
+Trello: https://trello.com/b/1hsEUo1s/task-manager
+Firebase console: https://console.firebase.google.com/
+
 # Frontend
 
 # Backend
