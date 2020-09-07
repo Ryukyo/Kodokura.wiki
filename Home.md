@@ -275,5 +275,59 @@ Content-Type: application/json
 ex:
 ```
 {
+  "user1": {
+    "answers": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      true,
+      false,
+      false
+    ],
+    "lang": "en",
+    "queueStatus": "Waiting",
+    "friendlist": [
+      "name1",
+      "name2"
+    ],
+    "createdAt": 1599455496400,
+    "status": "ACTIVE",
+    "email": "email",
+    "blocklist": [
+      "name3"
+    ],
+    "id": "u6AcBJKCW0m7oj3nmMBO",
+    "avatar_url": "avatar_url",
+    "name": "name"
+  },
+  "user2": {
+    "score": 7,
+    "blocklist": [],
+    "queueStatus": "Waiting",
+    "name": "tomoyuki",
+    "id": "as9Gnd6zEUe1vUtZrcmG",
+    "friendlist": [],
+    "avatar_url": "",
+    "email": "tomoyuki@tomomail.com",
+    "status": "ACTIVE",
+    "lang": "en",
+    "answers": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "createdAt": 1599455539084
+  }
 }
 ```
