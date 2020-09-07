@@ -211,3 +211,11 @@ ex:
 | :--- | :--- | 
 | 200 | OK |
 | 404 | NOT FOUND |
+
+## POST /chatqueue
+
+TODO
+
+## GET /chatqueue/:userId
+
+TODO 
