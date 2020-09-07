@@ -249,8 +249,6 @@ ex:
 
 ## GET /chatqueue/:userId
 
-TODO
-
 ### Request
 #### Header
 Content-Type: application/json
@@ -270,7 +268,31 @@ Content-Type: application/json
 #### body(json)
 | key | type | required | description |
 | :--- | :--- | :--- |:--- |
-| TBD | String | true | |
+| user1 | User | true | An object representing the user who accessed it, with the following attributes |
+| user1.id | String | true | |
+| user1.queueStatus | String | true | |
+| user1.createdAt | timestamp | true |  |
+| user1.name | String | true | |
+| user1.email | String | true | |
+| user1.status | String | true | default: ACTIVE |
+| user1.answers | Array of (TDB) | true | default: [] |
+| user1.avatar_url | String | true | default: "" |
+| user1.lang | String | true | default: en |
+| user1.friendlist | Array of (TDB) | true | default: [] |
+| user1.blocklist | Array of (TDB) | true | default: [] |
+| user２ | User | true | An object representing the user who matched with user1, with the following attributes |
+| user2.id | String | true | |
+| user2.score | Integer | true | Match score with user1 |
+| user2.queueStatus | String | true | |
+| user2.createdAt | timestamp | true |  |
+| user2.name | String | true | |
+| user2.email | String | true | |
+| user2.status | String | true | default: ACTIVE |
+| user2.answers | Array of (TDB) | true | default: [] |
+| user2.avatar_url | String | true | default: "" |
+| user2.lang | String | true | default: en |
+| user2.friendlist | Array of (TDB) | true | default: [] |
+| user2.blocklist | Array of (TDB) | true | default: [] |
 
 ex:
 ```
