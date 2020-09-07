@@ -214,7 +214,38 @@ ex:
 
 ## POST /chatqueue
 
-TODO
+### Request
+#### Header
+Content-Type: application/json
+
+#### body(json)
+| key | type | required | description | 
+| :--- | :--- | :--- | :--- |
+| id | String | true | user id | 
+
+ex:
+```
+{ "id": "fweagaweFDWEf" }
+```
+
+### Response
+
+#### Status
+| status | type | 
+| :--- | :--- | 
+| 201 | CREATED |
+| 404 | NOT FOUND |
+| 500 | SERVER ERROR |
+
+#### body(json)
+| key | type | required |
+| :--- | :--- | :--- |
+| message | String | true |
+
+ex:
+```
+{ message: "success" }
+```
 
 ## GET /chatqueue/:userId
 
