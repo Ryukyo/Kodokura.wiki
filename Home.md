@@ -268,6 +268,8 @@ Content-Type: application/json
 #### body(json)
 | key | type | required | description |
 | :--- | :--- | :--- |:--- |
+| chatroom | Chatroom | true | An object representing the chatroom |
+| chatroom.id | String | true | unique id (UUID v4 format) |
 | user1 | User | true | An object representing the user who accessed it, with the following attributes |
 | user1.id | String | true | |
 | user1.queueStatus | String | true | |
@@ -297,6 +299,9 @@ Content-Type: application/json
 ex:
 ```
 {
+  "chatroom": {
+    "id": "5119f005-c861-4a09-b4f1-cd5cbe239067"
+  },
   "user1": {
     "answers": [
       true,
