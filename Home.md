@@ -80,6 +80,7 @@ Content-Type: application/json
 | lang | String | true | default: en |
 | friendlist | Array of (TDB) | true | default: [] |
 | blocklist | Array of (TDB) | true | default: [] |
+| userScore | Integer | true | default: 0 |
 
 ex:
 ```
@@ -92,7 +93,8 @@ ex:
 	"avatar_url", "",
 	"lang", "en",
 	"friendlist": [],
-	"blocklist": []
+	"blocklist": [],
+	"userScore": 0
 }
 ```
 
@@ -116,6 +118,7 @@ Only the keys in the body will replace the existing values, and the other keys w
 | lang | String | false |  |
 | friendlist | Array of (TDB) | false |  |
 | blocklist | Array of (TDB) | false |  |
+| userScore | Integer | false | |
 
 ```
 {
@@ -142,6 +145,7 @@ Only the keys in the body will replace the existing values, and the other keys w
 | lang | String | true | default: en |
 | friendlist | Array of (TDB) | true | default: [] |
 | blocklist | Array of (TDB) | true | default: [] |
+| userScore | Integer | false | default: 0|
 
 ex:
 ```
@@ -154,7 +158,8 @@ ex:
 	"avatar_url", "",
 	"lang", "en",
 	"friendlist": [],
-	"blocklist": []
+	"blocklist": [],
+    "userScore": 0
 }
 ```
 
@@ -180,7 +185,8 @@ ex:
 		"avatar_url", "",
 		"lang", "en",
 		"friendlist": [],
-		"blocklist": []
+		"blocklist": [],
+        "userScore": 0
 	},
 	{
 		....
@@ -288,6 +294,7 @@ Content-Type: application/json
 | user1.lang | String | true | default: en |
 | user1.friendlist | Array of (TDB) | true | default: [] |
 | user1.blocklist | Array of (TDB) | true | default: [] |
+| user1.userScore | Integer | false | default: 0|
 | user２ | User | true | An object representing the user who matched with user1, with the following attributes |
 | user2.id | String | true | |
 | user2.score | Integer | true | Match score with user1 |
@@ -301,7 +308,7 @@ Content-Type: application/json
 | user2.lang | String | true | default: en |
 | user2.friendlist | Array of (TDB) | true | default: [] |
 | user2.blocklist | Array of (TDB) | true | default: [] |
-
+| user2.userScore | Integer | false | default: 0|
 ex:
 ```
 {
