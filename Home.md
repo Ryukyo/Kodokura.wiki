@@ -252,6 +252,9 @@ ex:
 
 ## GET /chatqueue/:userId
 
+After loading the chatqueue with the POST API, it is used to get the matching results.
+The matched results are the same over and over again unless a DELETE endpoint is called.
+
 ### Request
 #### Header
 Content-Type: application/json
@@ -303,61 +306,87 @@ ex:
 ```
 {
   "chatroom": {
-    "id": "5119f005-c861-4a09-b4f1-cd5cbe239067"
+    "id": "cd6954b9-e8be-4c23-a333-1cb9525548da"
   },
   "user1": {
+    "createdAt": 1599713821876,
+    "avatar_url": "",
+    "name": "flo123",
+    "blocklist": [],
+    "email": "flo@flo.flo",
     "answers": [
-      true,
-      false,
-      false,
       false,
       false,
       true,
+      true,
       false,
+      false,
+      true,
       true,
       false,
       false
     ],
-    "lang": "en",
     "queueStatus": "Waiting",
-    "friendlist": [
-      "name1",
-      "name2"
-    ],
-    "createdAt": 1599455496400,
+    "friendlist": [],
     "status": "ACTIVE",
-    "email": "email",
-    "blocklist": [
-      "name3"
-    ],
-    "id": "u6AcBJKCW0m7oj3nmMBO",
-    "avatar_url": "avatar_url",
-    "name": "name"
+    "lang": "en",
+    "id": "d5Lua4DE1BjHfFnTpfug",
+    "chatqueueId": "YbE68e52GKlqaAjbPycz"
   },
   "user2": {
-    "score": 7,
-    "blocklist": [],
+    "score": 0,
+    "email": "philly@philly.com",
     "queueStatus": "Waiting",
-    "name": "tomoyuki",
-    "id": "as9Gnd6zEUe1vUtZrcmG",
-    "friendlist": [],
-    "avatar_url": "",
-    "email": "tomoyuki@tomomail.com",
     "status": "ACTIVE",
-    "lang": "en",
+    "blocklist": [],
+    "friendlist": [],
+    "avatar_url": "/static/media/raichu.f2b5ef70.png",
     "answers": [
-      true,
-      false,
-      false,
-      false,
-      false,
-      false,
-      false,
-      false,
-      true,
-      false
+      "true",
+      "false",
+      "false",
+      "true",
+      "false",
+      "true",
+      "false"
     ],
-    "createdAt": 1599455539084
+    "createdAt": 1599713821876,
+    "name": "philly",
+    "lang": "en",
+    "id": "Q4B0KMxLliWiRseIMWWa",
+    "chatqueueId": "51qfodAxfc04FTcESfPi"
   }
+}
+```
+
+## GET /chatqueue/:chatroomId
+
+Deleting the Matching Results.
+
+### Request
+#### Header
+Content-Type: application/json
+
+#### Path Parameter
+| key | type | required |
+| :--- | :--- | :--- |
+| chatroomId | String | true |
+
+### Response
+#### Status
+| status | type | 
+| :--- | :--- | 
+| 200 | OK |
+| 404 | NOT FOUND |
+
+#### body(json)
+| key | type | required | description |
+| :--- | :--- | :--- |:--- |
+| message | String | true |  |
+
+ex:
+```
+ {
+  "message": "Chatroom id cd6954b9-e8be-4c23-a333-1cb9525548da was deleted"
 }
 ```
