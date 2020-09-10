@@ -214,6 +214,9 @@ ex:
 
 ## POST /chatqueue
 
+Add the requested user to the chat waiting list.
+After 15 minutes, they will be placed on the waiting list or expired.
+
 ### Request
 #### Header
 Content-Type: application/json
