@@ -261,6 +261,13 @@ ex:
 After loading the chatqueue with the POST API, it is used to get the matching results.
 The matched results are the same over and over again unless a DELETE endpoint is called.
 
+Among the users on the wait list, those with an elapsed time of less than 15 minutes will be matched with the users with the highest liking.
+The following users will not be matched.
+
+- blocked
+- language is not the same
+- status is not ACTIVE
+
 ### Request
 #### Header
 Content-Type: application/json
