@@ -300,7 +300,7 @@ Content-Type: application/json
 | user1.avatar_url | String | true | default: "" |
 | user1.lang | String | true | default: en |
 | user1.friendlist | Array of (TDB) | true | default: [] |
-| user1.blocklist | Array of (TDB) | true | default: [] |
+| user1.blocklist | Array of { name: ..., id: ...} | true | default: [] |
 | user1.userScore | Integer | false | default: 0|
 | user２ | User | true | An object representing the user who matched with user1, with the following attributes |
 | user2.id | String | true | |
@@ -314,7 +314,7 @@ Content-Type: application/json
 | user2.avatar_url | String | true | default: "" |
 | user2.lang | String | true | default: en |
 | user2.friendlist | Array of (TDB) | true | default: [] |
-| user2.blocklist | Array of (TDB) | true | default: [] |
+| user2.blocklist | Array of { name: ..., id: ...} | true | default: [] |
 | user2.userScore | Integer | false | default: 0|
 ex:
 ```
